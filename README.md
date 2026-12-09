@@ -1,7 +1,8 @@
 ﻿# Valhalla
 
 Hola, soy Tomás.
-
+Clan: Ritchie
+Repo:https://github.com/Tomas497/valhalla-landing-Tomas-Ortiz-
 Esta es mi landing page para la prueba de Valhalla. La hice con HTML y CSS, sin JavaScript y sin frameworks, tratando de que se viera limpia y se pareciera al diseño.
 
 ## Qué tiene
